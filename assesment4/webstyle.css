@@ -1,0 +1,90 @@
+body {
+    background-color: #e85b93;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* -- Decorative header scrollwork -- */
+.header-ornament {
+   text-align: center;
+   text-decoration-color: black;
+   padding: 20px;
+   position: relative;
+   
+}
+
+.Divider {
+    width: 500px;
+}
+
+/* --Shopping cart-icon -- */
+#shopping-cart {
+    width: 11%;
+    height: 11%;
+    display:  absolute;
+    float: right;
+    
+    
+}
+
+
+/* -- Gallery container -- */
+.gallery {
+    width: 60%;
+    margin: auto;
+} 
+
+/* -- Individual photo card -- */
+.photo-card,
+.photo-card,
+.photo-card,
+.photo-card {
+    margin-bottom: 40px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+/* Text under each image */
+.gallery p {
+    background-color: #e6e2c8;
+    color: #29c6e6;
+    padding: 11px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* Add to basket button */
+button {
+    margin-top: 4px;
+    padding: 4px 9px;
+    font-size: 11px;
+    cursor: cursor;
+}
+
+/* Hover effect for usability */
+button:hover {
+    background-color: whitesmoke;
+}
+
+/* Footer */
+footer {
+    margin-left: 20px;
+    padding-bottom: 20px;
+    font-size: 22px;
+}
+
+/* menu */
+#menu {
+    list-style: disc;
+}
+
+#menu {
+    color: black;
+    text-decoration: underline;
+    font-size: 32px;
+}
+
